@@ -18,5 +18,5 @@ Swagger  | Library to documentation and test API
 Process   | Details
 --------- | ------
 User  |  The API is public, to have access are necessary register with a valid email. The user should send the email and name, the application will send an email with the password to generate the token. 
-External API  | The application access a external API to get counter detail this details contais the villages names. You can find The API counter details in :
+External API  | The application access a external API to get counter detail this details contais the villages names. You can find The API counter details in : git@github.com:wanessarodnasc/coding-counter-detail.git
   
