@@ -1,1 +1,3 @@
-Welcome to the energy-consumption-report wiki!
+**# Energy Consumption Report **
+
+This API have the purpose of provide report about energy consumption.
